@@ -1,2 +1,3 @@
-# quantara3
-website
+# QUANTARA
+
+Betting tracker with demo odds and analytics.
